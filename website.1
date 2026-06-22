@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motheo Letsapa School Camp Fundraiser</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(-45deg,#FFD6E8,#D8FFF6,#E8D9FF,#CFFFEA);
+    background-size:400% 400%;
+    animation:gradientBG 15s ease infinite;
+    padding:40px 20px;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    max-width:1300px;
+    margin:auto;
+}
+
+/* GLASSMORPHISM CARD */
+
+.glass{
+    background:rgba(255,255,255,0.30);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.4);
+    border-radius:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+}
+
+/* HERO */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    padding:50px;
+    margin-bottom:40px;
+    animation:fadeIn 1s ease;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.goal{
+    font-size:3rem;
+    font-weight:800;
+    color:#7B68EE;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    color:#28324A;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.intro{
+    font-size:1.2rem;
+    line-height:1.9;
+    color:#333;
+}
+
+.highlight{
+    margin-top:20px;
+    font-weight:700;
+    color:#7B68EE;
+    font-size:1.2rem;
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:500px;
+    border-radius:25px;
+    object-fit:cover;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+    transition:0.5s;
+}
+
+.hero-image img:hover{
+    transform:scale(1.03);
+}
+
+/* PROGRESS BAR */
+
+.progress-section{
+    padding:40px;
+    margin-bottom:40px;
+}
+
+.progress-section h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#5A4E7C;
+}
+
+.progress-container{
+    width:100%;
+    background:white;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    width:0%;
+    height:35px;
+    background:linear-gradient(90deg,#B8FFF2,#8CF7D5);
+    border-radius:50px;
+}
+
+.progress-text{
+    text-align:center;
+    margin-top:15px;
+    font-weight:600;
+    color:#444;
+}
+
+/* BENEFITS */
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    color:#5A4E7C;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-bottom:50px;
+}
+
+.card{
+    padding:35px;
+    text-align:center;
+    animation:float 5s ease-in-out infinite;
+}
+
+.card span{
+    font-size:4rem;
+}
+
+.card h3{
+    margin:20px 0;
+    color:#6A5ACD;
+    font-size:1.5rem;
+}
+
+.card p{
+    color:#444;
+    line-height:1.8;
+}
+
+/* WHY SUPPORT */
+
+.support{
+    padding:40px;
+    margin-bottom:40px;
+}
+
+.support h2{
+    margin-bottom:20px;
+    color:#5A4E7C;
+}
+
+.support p{
+    line-height:2;
+    color:#333;
+}
+
+/* FUTURE GOALS */
+
+.future{
+    padding:40px;
+    margin-bottom:40px;
+}
+
+.future h2{
+    color:#5A4E7C;
+    margin-bottom:20px;
+}
+
+.future p{
+    line-height:2;
+    color:#333;
+}
+
+/* BANK DETAILS */
+
+.bank{
+    padding:40px;
+    margin-bottom:40px;
+}
+
+.bank h2{
+    margin-bottom:25px;
+    color:#5A4E7C;
+}
+
+.bank-details{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.bank-box{
+    background:rgba(255,255,255,0.4);
+    padding:25px;
+    border-radius:20px;
+}
+
+.bank-box strong{
+    color:#6A5ACD;
+}
+
+/* QUOTE */
+
+.quote{
+    padding:40px;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.quote p{
+    font-size:1.4rem;
+    font-style:italic;
+    color:#6A5ACD;
+    line-height:1.8;
+}
+
+.quote span{
+    font-weight:700;
+    display:block;
+    margin-top:15px;
+}
+
+/* BUTTON */
+
+.donate-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:18px 40px;
+    background:#7B68EE;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:700;
+    transition:0.4s;
+}
+
+.donate-btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(123,104,238,0.3);
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    margin-top:40px;
+    padding:30px;
+}
+
+footer p{
+    margin-bottom:10px;
+    color:#444;
+}
+
+.creator{
+    color:#7B68EE;
+    font-size:1.2rem;
+    font-weight:700;
+}
+
+/* ANIMATIONS */
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:2.8rem;
+}
+
+.goal{
+    font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+
+<section class="hero glass">
+
+<div class="hero-content">
+
+<div class="goal">
+FUNDRAISING GOAL: R2500
+</div>
+
+<h1>Please Donate to My School Camp Fund</h1>
+
+<p class="intro">
+
+Hello and welcome!
+
+<br><br>
+
+My name is <strong>Motheo Letsapa</strong>, a Grade 12 learner at
+<strong>Living Faith Independent Combined School</strong>.
+
+<br><br>
+
+I am seeking support to attend an educational school camp that will play an important role in my personal and academic development. This camp is more than just a trip—it is an opportunity to strengthen my leadership abilities, improve my teamwork skills, and develop the confidence needed to face future challenges.
+
+<br><br>
+
+As I prepare for my final Grade 12 examinations, this experience will help me build essential life skills such as communication, responsibility, problem-solving, and self-discipline. The lessons and experiences gained from this camp will contribute significantly to my personal growth, academic success, and future aspirations.
+
+</p>
+
+<p class="highlight">
+Your support, big or small, will make a meaningful difference and help build my future.
+</p>
+
+<a href="#bank" class="donate-btn">
+Support My Future
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<!-- PLACE YOUR PHOTO IN THE SAME FOLDER AS THIS HTML FILE -->
+<img src="motheo.jpg" alt="Motheo Letsapa">
+
+</div>
+
+</section>
+
+<!-- PROGRESS -->
+
+<section class="progress-section glass">
+
+<h2>Fundraising Progress</h2>
+
+<div class="progress-container">
+<div class="progress-bar"></div>
+</div>
+
+<div class="progress-text">
+R0 Raised of R2500 Goal
+</div>
+
+</section>
+
+<!-- BENEFITS -->
+
+<h2 class="section-title">
+How This Camp Will Benefit Me
+</h2>
+
+<div class="cards">
+
+<div class="card glass">
+<span>🏆</span>
+<h3>Leadership</h3>
+<p>
+This camp will help me develop confidence, leadership skills and the ability to inspire others through meaningful challenges and team activities.
+</p>
+</div>
+
+<div class="card glass">
+<span>🤝</span>
+<h3>Teamwork</h3>
+<p>
+I will learn to collaborate effectively, communicate clearly and work successfully with others from different backgrounds.
+</p>
+</div>
+
+<div class="card glass">
+<span>📚</span>
+<h3>Academic Growth</h3>
+<p>
+The experience will strengthen my discipline, focus and preparation for my final examinations and future studies.
+</p>
+</div>
+
+</div>
+
+<!-- WHY SUPPORT -->
+
+<section class="support glass">
+
+<h2>Why Your Support Matters</h2>
+
+<p>
+Your contribution is not only helping me attend a school camp but also investing in my future. The skills I gain from this experience will support my educational journey, build my confidence and prepare me for opportunities beyond the classroom. Every donation brings me one step closer to achieving my goal and making the most of this valuable opportunity.
+</p>
+
+</section>
+
+<!-- FUTURE GOALS -->
+
+<section class="future glass">
+
+<h2>My Future Aspirations</h2>
+
+<p>
+After completing Grade 12, I aspire to pursue higher education and continue developing the knowledge, leadership qualities and life skills needed to make a positive impact in my community and future career. This camp is an important stepping stone toward achieving those goals.
+</p>
+
+</section>
+
+<!-- BANK DETAILS -->
+
+<section class="bank glass" id="bank">
+
+<h2>Banking Details</h2>
+
+<div class="bank-details">
+
+<div class="bank-box">
+<strong>BANK</strong><br><br>
+TYME BANK
+</div>
+
+<div class="bank-box">
+<strong>ACCOUNT NUMBER</strong><br><br>
+51121873214
+</div>
+
+<div class="bank-box">
+<strong>BRANCH CODE</strong><br><br>
+678910
+</div>
+
+</div>
+
+<center>
+<a href="#" class="donate-btn">
+Donate Today
+</a>
+</center>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote glass">
+
+<p>
+"Education is the most powerful weapon which you can use to change the world."
+</p>
+
+<span>— Nelson Mandela</span>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="glass">
+
+<p>
+Thank you for your generosity, encouragement and support.
+</p>
+
+<p class="creator">
+This website was created by Motheo Letsapa
+</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
